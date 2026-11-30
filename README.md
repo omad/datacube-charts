@@ -10,11 +10,9 @@ chart repo:
 
 `helm repo add datacube-charts https://opendatacube.github.io/datacube-charts/charts/`
 
-Documentation for installing each chart is available in their own directories.
+Notes on using each chart are in the `README.md` in its directory.
 
-## CI Linting
-
-To pass lint, run [`helm-docs`](https://github.com/norwoodj/helm-docs) from
-the repo root after changing any chart values, and commit the
-regenerated `README.md` files. CI runs `helm-docs` and fails if the
-committed docs are out-of-date.
+The latest chart versions are listed on the
+[GitHub releases page](https://github.com/opendatacube/datacube-charts/releases)
+and on [Artifact Hub](https://artifacthub.io/packages/search?org=opendatacube).
+Available configuration values are documented in each chart's `values.yaml`.
